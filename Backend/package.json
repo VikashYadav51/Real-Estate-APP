@@ -1,0 +1,34 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Real Estate Backend code",
+  "keywords": [
+    "Express.js",
+    "MongoDB",
+    "Node.js",
+    "JWT",
+    "Cloudinary",
+    "NPM",
+    "Packeage",
+    "Nodemon",
+    "Multer",
+    "Pipelines",
+    "Status",
+    "Code"
+  ],
+  "homepage": "https://github.com/VikashYadav51/Property-Listing-Transaction-Management-Platform/tree/main#readme",
+  "bugs": {
+    "url": "https://github.com/VikashYadav51/Property-Listing-Transaction-Management-Platform/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VikashYadav51/Property-Listing-Transaction-Management-Platform.git#main"
+  },
+  "license": "ISC",
+  "author": "VIKASH YADAV",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "index.js"
+  }
+}
